@@ -56,12 +56,20 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 1 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-22 | 8 | 28 | 5 | 1 | 8 | 24 |
-| last180d | 2026-06-24 | 9 | 29 | 5 | 2 | 8 | 53 |
-| 360d | 2025-12-26 | 13 | 37 | 5 | 7 | 10 | 73 |
-| last720d | 2024-12-31 | 21 | 45 | 5 | 13 | 11 | 142 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 1 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-23 | 8 | 28 | 5 | 1 | 8 | 24 |
+| last180d | 2026-06-25 | 9 | 29 | 5 | 2 | 8 | 53 |
+| 360d | 2025-12-27 | 13 | 37 | 5 | 7 | 10 | 73 |
+| last720d | 2025-01-01 | 21 | 45 | 5 | 13 | 11 | 142 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/wait-on). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -72,4 +80,4 @@ Install metadata for wait-on lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:17:25Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:33:04Z._
