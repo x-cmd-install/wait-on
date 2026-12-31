@@ -26,13 +26,13 @@ x install wait-on
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5 / 10**
+总评分: **4.5 / 10**
 
 评分最低的几项:
 
 - **Code-Review** (4/10) — Found 8/17 approved changesets -- score normalized to 4
+- **Maintained** (4/10) — 0 commit(s) and 5 issue activity found in the last 90 days -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -56,12 +56,12 @@ x install wait-on
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 1 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 1 | 1 | 6 | 0 | 4 | 0 |
-| last180d | 2026-07-03 | 9 | 29 | 6 | 1 | 8 | 52 |
-| 360d | 2026-01-04 | 13 | 37 | 6 | 6 | 10 | 73 |
-| last720d | 2025-01-09 | 21 | 45 | 6 | 13 | 11 | 142 |
+| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 1 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 1 | 1 | 6 | 0 | 4 | 0 |
+| last180d | 2026-07-04 | 9 | 29 | 6 | 1 | 8 | 52 |
+| 360d | 2026-01-05 | 13 | 37 | 6 | 6 | 10 | 73 |
+| last720d | 2025-01-10 | 21 | 44 | 6 | 13 | 11 | 142 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ wait-on 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:01:37Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:00:51Z._
